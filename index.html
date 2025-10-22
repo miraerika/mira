@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <img src="lg.avif" alt="Logo">
+            </div>
+            <button class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero" onclick="closeMenu()">Home</a></li>
+                <li><a href="#about" onclick="closeMenu()">About</a></li>
+                <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+                <li><a href="#certifications" onclick="closeMenu()">Certifications</a></li>
+                <li><a href="#work" onclick="closeMenu()">Experience</a></li>
+                <li><a href="#cta" onclick="closeMenu()">Contact</a></li>
+                <li><a href="#testimonials" onclick="closeMenu()">Testimonials</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container hero-content">
+            <h1>What is up? I'm Mirakeeeeel</h1>
+            <p>"Small progress is still a progress."</p>
+            <a href="#contact" class="hero-btn">START</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="myself.png" alt="Profile Image">
+                </div>
+                <div class="about-text">
+                    <h3>WANNABE PROGRAMMER/IT TEACHER</h3>
+                    <p>Hello! I'm Mirakel, I am one of the WANNABEE PROGRAMMER or soon to be IT TEACHER.</p>
+                    <p>I don't have the skills like the other, but I believe we born differently and uniquely.</p>
+                    <p>I believe in saying "Small progress is still a progress", because every individual has a unique skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML/CSS</h3>
+                    <p>We are not call individual for nothing. It has a lot of meaning.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JAVASCRIPT</h3>
+                    <p>But it depends on the person sorrounds u, on how they mean it to them.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h3>REACT</h3>
+                    <p>We are call individual because we all have different purpose in this world.</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>DESIGN</h3>
+                    <p>Don't make it hard for yourself, just keep doing. Every little things you've made are appreciated.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="g.png" alt="g png">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-commerce Mockup (HTML, CSS, PHP, MySQL)</h3>
+                        <p>  
+                            <li>Developed a prototype of an online shop with login, product listing, and checkout functionality.Used PHP and MySQL for back-end database management.</li> 
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="h.png" alt="h png">
+                    </div>
+                    <div class="project-info">
+                        <h3>Quiz Management System (C++)</h3>
+                        <p> 
+                            <li> Developed a console-based quiz program with multiple subjects and randomized questions.Applied arrays, functions, and file handling to manage questions and scores.</li> 
+                        </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="i.png" alt="i png">
+                    </div>
+                    <div class="project-info">
+                        <h3>Inventory Management System (Java)</h3>
+                        <p>
+                            <li>Created a system for tracking products, stock levels, and sales.Integrated search and update features to improve efficiency.</li>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="cert-container">
+                <div class="cert-card">
+                    <h3>Certified Wannabe Ethical Hacker (CEH)</h3>
+                    <p>Skills in penetration testing and security analysis.</p>
+                </div>
+                <div class="cert-card">
+                    <h3>STILL LEARNING TOGETHER WITH MY BUDDY, AI</h3>
+                   <p>Web structure and markup.</p>
+                </div>
+                <div class="cert-card">
+                    <h3>Google Wannabe IT Support Professional</h3>
+                    <p>Technical support, troubleshooting, and system administration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="work">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                      <h3>IT Programmer Intern</h3>
+                        <p>Assisted in developing and debugging web applications using HTML, CSS, JavaScript, and PHP.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                    <h3>Freelance Programmer</h3>
+                    <p>Designed and developed small-scale applications for clients, including quiz systems, inventory management systems, and portfolio websites.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta">
+        <div class="container">
+            <h2>WANNABE IT PROGRAMMER</h2>
+            <p>CALL MY NAME, I WON'T BE THERE</p>
+            <a href="#contact" class="cta-btn">Contact Me</a>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Mirakel you're one of a kind! I can't wait to work with you.</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="ricky.jpg" alt="Client 1">
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Ree</h4>
+                            <p>Java Script</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">Working with Mirakel was a great experience. Overqualified for me.</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="romel.jpg" alt="Client 2">
+                        </div>
+                        <div class="author-info">
+                            <h4>Mr. Romel</h4>
+                            <p>Html Professor</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">HIGHLY RECOMMENDED TO THOSE NEW IN THIS INDUSTY!</p>
+                    <div class="testimonial-author">
+                        <div class="author-img">
+                            <img src="gigile.jpg" alt="Client 3">
+                        </div>
+                        <div class="author-info">
+                            <h4>Ma'am Gigile</h4>
+                            <p>C++ TEACHER</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Portfolio</h3>
+                    <p>A showcase of my skills, experience, and projects as a frontend developer.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Manila, Philippines</li>
+                        <li><i class="fas fa-phone"></i> 09123456789</li>
+                        <li><i class="fas fa-envelope"></i> mirakel123@ex.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; MIRAKEL PORTFOLIO</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        function closeMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.remove('active');
+        }
+    </script>
+</body>
+</html>
